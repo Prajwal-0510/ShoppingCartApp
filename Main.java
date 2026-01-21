@@ -7,9 +7,10 @@ public class Main {
 
         Scanner sc = new Scanner(System.in);
 
-        Product p1 = new Product("Laptop", 50000, 5);
-        Product p2 = new Product("Mouse", 500, 10);
-        Product p3 = new Product("Keyboard", 1500, 7);
+        Product p1 = new Product("Apple", 120, 20);
+        Product p2 = new Product("Banana", 40, 50);
+        Product p3 = new Product("Mango", 150, 15);
+
 
         ShoppingCart cart = new ShoppingCart();
 
@@ -27,9 +28,10 @@ public class Main {
 
                 case 1:
                     System.out.println("Products Available:");
-                    System.out.println("1. Laptop");
-                    System.out.println("2. Mouse");
-                    System.out.println("3. Keyboard");
+                    System.out.println("1. Apple");
+                    System.out.println("2. Banana");
+                    System.out.println("3. Mango");
+
                     System.out.print("Select product: ");
                     int productChoice = sc.nextInt();
 
